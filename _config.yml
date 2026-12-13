@@ -1,0 +1,4 @@
+# GitHub Pages（Jekyll）で公開する場合に、AI エージェント向けの文書を配信から外す
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
